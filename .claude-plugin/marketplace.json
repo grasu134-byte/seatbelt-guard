@@ -1,0 +1,14 @@
+{
+  "name": "seatbelt-guard",
+  "description": "Seatbelt Guard: a safety net for Claude Code.",
+  "owner": {
+    "name": "Cristian Barbescu"
+  },
+  "plugins": [
+    {
+      "name": "seatbelt-guard",
+      "source": "./",
+      "description": "Backs up your files before risky commands, asks before big or irreversible ones, blocks disasters, undoes anything."
+    }
+  ]
+}

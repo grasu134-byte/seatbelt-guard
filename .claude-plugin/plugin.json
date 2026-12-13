@@ -1,0 +1,14 @@
+{
+  "name": "seatbelt-guard",
+  "displayName": "Seatbelt Guard",
+  "version": "1.0.0",
+  "description": "A safety net for Claude Code: backs up your files before risky commands, asks before big or irreversible ones, blocks disasters like rm -rf ~, and undoes anything.",
+  "author": {
+    "name": "Cristian Barbescu",
+    "url": "https://shopcheck.shop/seatbelt/"
+  },
+  "homepage": "https://shopcheck.shop/seatbelt/",
+  "repository": "https://github.com/grasu134-byte/seatbelt-guard",
+  "license": "MIT",
+  "keywords": ["safety", "backup", "undo", "hooks", "security"]
+}
